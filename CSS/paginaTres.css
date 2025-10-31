@@ -1,0 +1,196 @@
+header{
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(rgb(215, 217, 253),  rgb(183, 208, 255));
+}
+body{
+    background-color:rgb(245, 231, 209);
+    margin: 0;
+}
+.Musica{
+    height: 20px;
+    padding: 0;
+    text-align: center;
+    font-size: 2.3em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+.primero{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+    align-content: flex-end;
+    justify-content: flex-end;
+}
+.tercero{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+    align-content: flex-end;
+    justify-content: flex-start;
+}
+.uno{
+    width: 100%;
+    height: 900px;
+    background-color:rgb(183, 208, 255);
+    display: flex;
+}
+.segundo{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);
+}    
+a{
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    border: none;
+    background-color: aliceblue;
+    height: 70px;
+    border-radius: 50px;
+}
+.atras{
+    height: 70px;
+    border-radius: 20px;    
+}
+.back{
+    width: 60px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+h1{
+    text-align: center;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    font-size: 3.5em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+.definicion{
+    border-radius: 300px;
+    margin: 50px;
+    text-align: center;
+    font-size: 1.5em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+.dos{
+    width: 100%;
+    height: 900px;
+    background-color:rgb(183, 208, 255);
+    display: flex;
+
+}
+.primero2{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+}
+.segundo2{
+    width: 30% ;
+    height: 650px;
+    margin: auto;
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+    align-content: space-around;
+
+}
+.tercero2{
+    width: 30% ;
+    height: 660px;
+    margin: auto;
+    background-color: rgb(51, 48, 112);
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    color: rgb(255, 255, 255);  
+    flex-direction: column;
+}
+.definicion2{
+    margin: 10px;
+    text-align: center;
+    font-size: 1.3em; 
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;   
+}
+.abajo{
+    width:300px ;
+    height: 300px;
+}
+.niño{
+    align-items: center;
+}
+ul{   
+    font-size: 1.53em;
+    align-content: center;
+    margin: 10px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style:normal;
+
+}
+.Social{
+    height: 20px;
+    padding: 0;
+    margin: 15px;
+    text-align: center;
+    font-size: 2.3em;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    
+}
+.definicion3{
+    margin: 10px;
+    text-align: center;
+    font-size: 0.9em; 
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;   
+}
